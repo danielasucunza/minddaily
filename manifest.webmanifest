@@ -1,0 +1,12 @@
+{
+  "name": "Mind Daily",
+  "short_name": "Mind Daily",
+  "description": "Learn something new every day.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f7f4",
+  "theme_color": "#29455b",
+  "icons": [
+    {"src": "mind-daily-icon.png", "sizes": "1254x1254", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
